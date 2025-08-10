@@ -1,1 +1,0 @@
-# vintiy-dropshipping
